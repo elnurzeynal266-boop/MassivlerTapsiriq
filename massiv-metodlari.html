@@ -1,0 +1,109 @@
+HTML
+
+
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Massiv Metodları - Tapşırıqlar</title>
+    <link rel="stylesheet" href="massive.css">
+</head>
+<body>
+
+    <nav class="sidebar">
+        <h2>Naviqasiya</h2>
+        <ul>
+            <li><a href="#tap1">Tapşırıq 1</a></li>
+            <li><a href="#tap2">Tapşırıq 2</a></li>
+            <li><a href="#tap3">Tapşırıq 3</a></li>
+            <li><a href="#tap4">Tapşırıq 4</a></li>
+            <li><a href="#tap5">Tapşırıq 5</a></li>
+            <li><a href="#tap6">Tapşırıq 6</a></li>
+            <li><a href="#tap7">Tapşırıq 7</a></li>
+            <li><a href="#tap8">Tapşırıq 8</a></li>
+            <li><a href="#tap9">Tapşırıq 9</a></li>
+            <li><a href="#tap10">Tapşırıq 10</a></li>
+        </ul>
+    </nav>
+
+    <main class="content">
+        <header>
+            <h1>Zeynalov Elnur JS Metodlar Ev Tapsiriqlari</h1>
+            <p>Massiv metodları - Tapşırıq toplusu</p>
+        </header>
+
+        <section id="tap1" class="task-card">
+            <h3>TAPŞIRIQ 1 <span class="badge">push, pop, shift, unshift</span></h3>
+            <p>Səbət simulyasiyası. Boş sebet massivi yarat, sona çörək/süd, əvvələ yumurta əlavə et, elementləri sil və izlə.</p>
+            <button class="btn" onclick="showTask1()">Cavabı Göstər</button>
+            <div id="res1" class="result-box"></div>
+        </section>
+
+        <section id="tap2" class="task-card">
+            <h3>TAPŞIRIQ 2 <span class="badge">includes, indexOf, lastIndexOf</span></h3>
+            <p><code>[4, 9, 15, 9, 27, 9, 31]</code> massivində 15 və 100-ü yoxla, 9 rəqəminin mövqelərini tap.</p>
+            <button class="btn" onclick="showTask2()">Cavabı Göstər</button>
+            <div id="res2" class="result-box"></div>
+        </section>
+
+        <section id="tap3" class="task-card">
+            <h3>TAPŞIRIQ 3 <span class="badge">slice</span></h3>
+            <p>Həftənin günləri massivindən orijinala toxunmadan iş və istirahət günlərini ayırın.</p>
+            <button class="btn" onclick="showTask3()">Cavabı Göstər</button>
+            <div id="res3" class="result-box"></div>
+        </section>
+
+        <section id="tap4" class="task-card">
+            <h3>TAPŞIRIQ 4 <span class="badge">splice</span></h3>
+            <p>Fənlər massivində Python-u silib C# qoyun, Bootstrap əlavə edin və son iki elementi silin.</p>
+            <button class="btn" onclick="showTask4()">Cavabı Göstər</button>
+            <div id="res4" class="result-box"></div>
+        </section>
+
+        <section id="tap5" class="task-card">
+            <h3>TAPŞIRIQ 5 <span class="badge">concat, join</span></h3>
+            <p>İki fərqli qrup massivini birləşdirin və fərqli ayırıcılarla sətir formatında çap edin.</p>
+            <button class="btn" onclick="showTask5()">Cavabı Göstər</button>
+            <div id="res5" class="result-box"></div>
+        </section>
+
+        <section id="tap6" class="task-card">
+            <h3>TAPŞIRIQ 6 <span class="badge">sort, reverse</span></h3>
+            <p>Ballar massivini artan və azalan sıra ilə düzün. Meyvələri əlifba sırası ilə sıralayın.</p>
+            <button class="btn" onclick="showTask6()">Cavabı Göstər</button>
+            <div id="res6" class="result-box"></div>
+        </section>
+
+        <section id="tap7" class="task-card">
+            <h3>TAPŞIRIQ 7 <span class="badge">forEach</span></h3>
+            <p>Məhsullar və qiymətlər massivini index parametrindən istifadə edərək formatlı çap edin.</p>
+            <button class="btn" onclick="showTask7()">Cavabı Göstər</button>
+            <div id="res7" class="result-box"></div>
+        </section>
+
+        <section id="tap8" class="task-card">
+            <h3>TAPŞIRIQ 8 <span class="badge">map, filter</span></h3>
+            <p>İmtahan nəticələrindən keçənləri seçin, bonus bal əlavə edin və zəncirləmə metodunu yoxlayın.</p>
+            <button class="btn" onclick="showTask8()">Cavabı Göstər</button>
+            <div id="res8" class="result-box"></div>
+        </section>
+
+        <section id="tap9" class="task-card">
+            <h3>TAPŞIRIQ 9 <span class="badge">find, findIndex, some, every</span></h3>
+            <p>Yaşlar massivində 18-dən böyük ilk yaşı, indexini tapın və yetkinlik yoxlamaları edin.</p>
+            <button class="btn" onclick="showTask9()">Cavabı Göstər</button>
+            <div id="res9" class="result-box"></div>
+        </section>
+
+        <section id="tap10" class="task-card">
+            <h3>TAPŞIRIQ 10 <span class="badge">reduce</span></h3>
+            <p>Satışlar massivində ümumi cəmi, ən böyük satışı və 100-dən böyük satışların cəmini tapın.</p>
+            <button class="btn" onclick="showTask10()">Cavabı Göstər</button>
+            <div id="res10" class="result-box"></div>
+        </section>
+    </main>
+
+    <script src="massive.js"></script>
+</body>
+</html>
